@@ -3395,6 +3395,33 @@
     "updates": "static",
     "url": "https://deployagent.com/"
   },
+  "deploybase.eu": {
+    "api": true,
+    "cloud": "Scaleway",
+    "costs": "freemium",
+    "custom_domain": true,
+    "free_hostname_limit": 1,
+    "hosted": "FR",
+    "hosts": [
+      "fn.deploybase.eu",
+      "sites.deploybase.eu"
+    ],
+    "jurisdiction": "NL",
+    "post_methods": [
+      "api",
+      "git",
+      "web"
+    ],
+    "public": true,
+    "remark": "European static-site and serverless hosting by TwanIT. Free plan: 1 site, 100 GB/month traffic and 200 build minutes; folder upload or Git builds, custom domains/TLS. Function endpoints are in open beta from the paid Starter plan.",
+    "signup_verification": [
+      "email"
+    ],
+    "status": "active",
+    "type": "paas",
+    "updates": "both",
+    "url": "https://deploybase.eu/"
+  },
   "deploybase.io": {
     "api": true,
     "cloud": "Hetzner",
@@ -10924,12 +10951,23 @@
   },
   "statichost.eu": {
     "ads": false,
+    "costs": "freemium",
+    "custom_domain": true,
+    "free_hostname_limit": 1,
     "hosted": "DE",
     "hosts": [
       "statichost.page"
     ],
+    "jurisdiction": "SE",
+    "post_methods": [
+      "git",
+      "web"
+    ],
     "public": true,
-    "remark": "Static hosting for frontend developers who care where their sites live. Git push, custom domain, done PSL-listed public suffix(es). | ad-free: static verbatim serving, no injection",
+    "remark": "100% European static hosting. Free Hobby plan: 1 site, 10 GB/month bandwidth and 100 build minutes; Git builds or zip upload, custom domains/TLS. PSL-listed public suffix. | ad-free: static verbatim serving, no injection",
+    "signup_verification": [
+      "email"
+    ],
     "status": "active",
     "type": "pages",
     "updates": "static",

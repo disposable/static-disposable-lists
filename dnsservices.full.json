@@ -31,6 +31,70 @@
     "updates": "static",
     "url": "https://1gb.ua/"
   },
+  "20dragons.com": {
+    "api": true,
+    "costs": "freemium",
+    "free_hostname_limit": 15,
+    "hosted": "NL",
+    "hosts": [
+      "aa.am",
+      "c0m.li",
+      "c0m.to",
+      "c11.eu",
+      "c22.eu",
+      "cd.am",
+      "fr.am",
+      "gg.gy",
+      "ho.am",
+      "ii.am",
+      "mm.am",
+      "n8.to",
+      "na.am",
+      "nl.am",
+      "nl.gl",
+      "nl.gy",
+      "of.to",
+      "om.to",
+      "oo.am",
+      "rift.tv",
+      "ro.to",
+      "uw.to",
+      "xi.to",
+      "zo.am"
+    ],
+    "jurisdiction": "AM",
+    "ns_hosts": [
+      "ns1.20dragons.eu",
+      "ns2.20dragons.net",
+      "ns3.20dragons.net",
+      "ns4.20dragons.net"
+    ],
+    "ns_suffixes": [
+      "20dragons.eu",
+      "20dragons.net"
+    ],
+    "public": true,
+    "record_types": [
+      "A",
+      "AAAA",
+      "CNAME",
+      "DNAME",
+      "TXT",
+      "NS",
+      "DS"
+    ],
+    "remark": "20dragons subdomain registry, successor to the legacy AA.AM interface. 15 free platform suffixes plus paid Plus/Premium suffixes; free accounts can register up to 15 subdomains. Third-party NS delegation is free; customer DNS record management is a paid feature.",
+    "signup_verification": [
+      "email"
+    ],
+    "status": "active",
+    "type": "registry",
+    "update_protocols": [
+      "http"
+    ],
+    "updates": "both",
+    "url": "https://www.20dragons.com/"
+  },
   "3322.org": {
     "api": true,
     "costs": "freemium",
@@ -102,20 +166,6 @@
     "status": "active",
     "type": "registry",
     "url": "https://www.4u.com/"
-  },
-  "aa.am": {
-    "costs": "free",
-    "hosted": "GB",
-    "hosts": [
-      "aa.am"
-    ],
-    "jurisdiction": "AM",
-    "public": true,
-    "remark": "AA.AM free domain registration + free DNS service (Armenia).",
-    "status": "active",
-    "type": "registry",
-    "updates": "both",
-    "url": "https://aa.am/"
   },
   "addictedto.beer": {
     "api": false,
@@ -42452,6 +42502,39 @@
     "updates": "both",
     "url": "https://freedns.afraid.org/"
   },
+  "freedns.hr": {
+    "costs": "free",
+    "hosted": "SI",
+    "hosts": [],
+    "jurisdiction": "HR",
+    "ns_hosts": [
+      "ns1.freedns.hr",
+      "ns2.freedns.hr",
+      "ns3.freedns.hr"
+    ],
+    "ns_suffixes": [
+      "freedns.hr"
+    ],
+    "own_domains": true,
+    "public": true,
+    "record_types": [
+      "A",
+      "AAAA",
+      "CNAME",
+      "MX",
+      "TXT",
+      "SRV",
+      "CAA"
+    ],
+    "remark": "Croatian free authoritative DNS hosting by Plus Hosting Grupa d.o.o.; unlimited customer domains and records, editable TTLs, URL redirection and three nameservers in Slovenia, Croatia and Italy. No subdomain issuance.",
+    "signup_verification": [
+      "email"
+    ],
+    "status": "active",
+    "type": "dns-only",
+    "updates": "static",
+    "url": "https://www.freedns.hr/"
+  },
   "freedns.tech": {
     "cloud": "Cloudflare",
     "hosted": "CA",
@@ -43313,7 +43396,8 @@
   "ipv64.net": {
     "api": true,
     "cloud": "Hetzner",
-    "costs": "free",
+    "costs": "freemium",
+    "free_hostname_limit": 3,
     "hosted": "DE",
     "hosts": [
       "any64.de",
@@ -43337,6 +43421,10 @@
       "wan64.de"
     ],
     "jurisdiction": "DE",
+    "ns_hosts": [
+      "ns1.ipv64.net",
+      "ns2.ipv64.net"
+    ],
     "ns_suffixes": [
       "ipv64.net"
     ],
@@ -43347,9 +43435,13 @@
       "AAAA",
       "CNAME",
       "MX",
-      "TXT"
+      "TXT",
+      "NS",
+      "SRV",
+      "TLSA",
+      "CAA"
     ],
-    "remark": "German free DDNS/DNS hosting. Free tier has no expiry; paid packages lapse back to free after 1 year",
+    "remark": "German DynDNS/DNS hosting by Prox IT UG. Free tier: 3 DynDNS domains and 64 updates/day; paid one-year account classes add domains/features and own-domain DNS. No automatic subscription renewal.",
     "signup_verification": [
       "email"
     ],
@@ -43357,7 +43449,8 @@
     "type": "ddns",
     "update_protocols": [
       "dyndns2",
-      "http"
+      "http",
+      "acme-dns01"
     ],
     "updates": "both",
     "url": "https://ipv64.net/"
@@ -46990,6 +47083,25 @@
     "type": "reserved",
     "updates": "static",
     "url": "https://wdc.com/"
+  },
+  "wedos.protection": {
+    "api": true,
+    "costs": "freemium",
+    "hosted": "CZ",
+    "hosts": [
+      "wedos.global"
+    ],
+    "jurisdiction": "LU",
+    "own_domains": true,
+    "public": true,
+    "remark": "WEDOS Protection reverse-proxy/CDN edge suffix. Customer domains receive generated <domain>.wedos.global CNAME targets; the suffix itself is not directly registrable. Free plan covers root plus one subdomain, with paid plans and add-ons.",
+    "signup_verification": [
+      "email"
+    ],
+    "status": "active",
+    "type": "reserved",
+    "updates": "static",
+    "url": "https://wedos.protection/"
   },
   "wharrison.com.au": {
     "cloud": "Cloudflare",

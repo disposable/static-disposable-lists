@@ -82,7 +82,7 @@
           "description": "DNS record types users may set on their hostnames",
           "items": {
             "type": "string",
-            "enum": ["A", "AAAA", "CNAME", "MX", "TXT", "NS", "SRV", "CAA", "PTR"]
+            "enum": ["A", "AAAA", "CNAME", "DNAME", "MX", "TXT", "NS", "DS", "SRV", "TLSA", "CAA", "PTR"]
           }
         },
         "own_domains": {

@@ -7068,6 +7068,23 @@
     ],
     "type": "mailbox"
   },
+  "thelemail.com": {
+    "cloud": "Cloudflare",
+    "costs": "freemium",
+    "hosted": "CA",
+    "hosts": [
+      "temail.org"
+    ],
+    "jurisdiction": "PT",
+    "mx_hosts": [
+      "mail.thelemail.com"
+    ],
+    "remark": "End-to-end encrypted mailbox service from Portugal. Free Personal/Free Family plans use @temail.org (1 GB per mailbox); paid plans add storage and custom domains. Signup does not require an external email, phone or payment method.",
+    "signup_verification": [
+      "none"
+    ],
+    "type": "mailbox"
+  },
   "thexyz.com": {
     "costs": "paid",
     "hosted": "US",
