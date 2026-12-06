@@ -61,6 +61,11 @@
       "mail.jabmag.com"
     ]
   },
+  "mailbin.cyou": {
+    "ip_addresses": [
+      "148.113.1.59"
+    ]
+  },
   "svuntik.com": {
     "ip_addresses": [
       "172.236.194.211"

@@ -410,3 +410,10 @@ atomicmail.io
 5secmail.com
 mailtemps.com
 nomail.li
+
+# https://github.com/disposable/disposable/issues/324 - shared MX IP 148.113.1.59
+mailbin.cyou
+mailbin.sbs
+gomall.space
+gomall.cyou
+benn.mom
