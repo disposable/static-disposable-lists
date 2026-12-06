@@ -5561,7 +5561,7 @@
       "mail.overmail.de",
       "mx1.aikq.de"
     ],
-    "remark": "Signup form shows free email registration and requires safe code/CAPTCHA; contact email/phone fields are not visibly marked required, but identity/address fields are requested.",
+    "remark": "Signup form shows free email registration and requires safe code/CAPTCHA; contact email/phone fields are not visibly marked required, but identity/address fields are requested. Live check 2026-12-06: signup page reachable, but TLS certificate for imap.overmail.de:993 and pop.overmail.de:995 expired 2023-09-14 (CN over-mail.org), so secure mailbox access is currently broken upstream.",
     "signup_verification": [
       "other"
     ],
