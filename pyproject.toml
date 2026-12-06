@@ -11,7 +11,7 @@ license = {file = "LICENSE"}
 requires-python = ">=3.11"
 dependencies = [
     "check-jsonschema>=0.37.1",
-    "dnspython",
+    "dnspython>=2.9.2",
 ]
 
 [project.optional-dependencies]
