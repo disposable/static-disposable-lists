@@ -334,16 +334,19 @@
     "type": "isp"
   },
   "agentmail.to": {
+    "cloud": "Vercel",
     "costs": "freemium",
+    "hosted": "US",
     "hosts": [
       "agentmail.to"
     ],
+    "jurisdiction": "US",
     "mx_hosts": [
       "inbound-smtp.us-east-1.amazonaws.com"
     ],
-    "remark": "Email API for AI agents. New inboxes get an agentmail.to address by default. IMAP/SMTP access. Free plan without a card, paid plans from $20/month.",
+    "remark": "API-first mailbox provider for AI agents. New inboxes use agentmail.to by default; IMAP/SMTP access verified. Free tier (3 inboxes, 3,000 emails/month) requires no card, paid plans from $20/month. Agent sign-up can omit a human email for a receive-only inbox; email OTP unlocks full permissions.",
     "signup_verification": [
-      "email"
+      "none"
     ],
     "type": "mailbox"
   },
