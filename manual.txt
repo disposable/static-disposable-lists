@@ -420,3 +420,15 @@ benn.mom
 
 # Free, no-signup, receive-only disposable email API for AI agents (https://aiemailservice.com)
 aiemailservice.com
+
+# MailSlurp (https://www.mailslurp.com) inbox domains; MX at mailslurp.mx and mxslurp.click
+zazamail.link
+sandbox.zazamail.link
+mailslurp.info
+mailslurp.mx
+mailslurp.net
+mailslurp.world
+mailslurp.xyz
+slurpbox.link
+slurpinbox.com
+slurpmail.link
