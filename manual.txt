@@ -420,3 +420,6 @@ benn.mom
 
 # Free, no-signup, receive-only disposable email API for AI agents (https://aiemailservice.com)
 aiemailservice.com
+
+# Per-inbox subdomains of roomsranked.com (wildcard MX mx.roomsranked.com, 95.216.182.84)
+u2i.roomsranked.com
