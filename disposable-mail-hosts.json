@@ -96,6 +96,14 @@
       "tempgbox-net.mail.protection.outlook.com"
     ]
   },
+  "tempmail.fish": {
+    "ip_addresses": [
+      "138.201.54.18"
+    ],
+    "mx_hosts": [
+      "api.tempmail.fish"
+    ]
+  },
   "tmp.al": {
     "ip_addresses": [
       "159.195.57.155"
