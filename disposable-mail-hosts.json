@@ -1,4 +1,12 @@
 {
+  "aiemailservice.com": {
+    "ip_addresses": [
+      "85.234.151.119"
+    ],
+    "mx_hosts": [
+      "mail.aiemailservice.com"
+    ]
+  },
   "boomlify.com": {
     "ip_addresses": [
       "202.78.170.241",
