@@ -350,6 +350,23 @@
     ],
     "type": "mailbox"
   },
+  "agentplane.net": {
+    "cloud": "Cloudflare",
+    "costs": "free",
+    "hosts": [
+      "agentplane.net"
+    ],
+    "mx_hosts": [
+      "route1.mx.cloudflare.net",
+      "route2.mx.cloudflare.net",
+      "route3.mx.cloudflare.net"
+    ],
+    "remark": "Mail-only domain (no website) issuing random-word aliases via Cloudflare Email Routing; addresses observed receiving account signup/login mail (disposable/disposable#340).",
+    "signup_verification": [
+      "email"
+    ],
+    "type": "forwarding"
+  },
   "aland.net": {
     "costs": "paid",
     "hosted": "FI",
