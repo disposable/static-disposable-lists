@@ -17,6 +17,14 @@
       "mail.rakibbd.com"
     ]
   },
+  "chatgpt.org.uk": {
+    "ip_addresses": [
+      "158.101.127.66"
+    ],
+    "mx_hosts": [
+      "email.chatgpt.org.uk"
+    ]
+  },
   "chtotoschemto.com": {
     "ip_addresses": [
       "195.201.61.101"
