@@ -419,3 +419,6 @@ benn.mom
 
 # Free, no-signup, receive-only disposable email API for AI agents (https://aiemailservice.com)
 aiemailservice.com
+
+# https://github.com/disposable/disposable/issues/344 - email testing service with inbound tenant subdomains
+imitate.email
