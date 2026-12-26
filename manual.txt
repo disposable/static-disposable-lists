@@ -422,3 +422,16 @@ aiemailservice.com
 
 # https://github.com/disposable/disposable/issues/344 - email testing service with inbound tenant subdomains
 imitate.email
+
+# https://github.com/disposable/disposable/issues/351 - fake-signup abuse reports + public interactsh (oast) domains
+gloatinggoat.com
+ecolanumht.info
+plezniq.com
+fibula.pro
+huanyuio.com
+oast.pro
+oast.live
+oast.site
+oast.fun
+oast.me
+oast.online
