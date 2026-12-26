@@ -17,14 +17,6 @@
    "mail.rakibbd.com"
   ]
  },
- "businessidentity.llc": {
-  "ip_addresses": [
-   "66.223.100.94"
-  ],
-  "mx_hosts": [
-   "mailserver.businessidentity.llc"
-  ]
- },
  "chtotoschemto.com": {
   "ip_addresses": [
    "195.201.61.101"
@@ -40,14 +32,17 @@
  },
  "emailfake.com": {
   "ip_addresses": [
+   "66.223.100.94",
+   "66.223.49.89",
    "91.196.52.205"
   ],
   "mx_hosts": [
+   "email-fake.com",
    "emailfake.com",
    "generator.email",
-   "tempm.com",
    "mail-fake.com",
-   "email-fake.com"
+   "mailserver.businessidentity.llc",
+   "tempm.com"
   ]
  },
  "erinn.biz": {
